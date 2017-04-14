@@ -2,7 +2,7 @@
 
 ### Feladat megoldója: Tóth Tamás (HOWX18)
 
-### Feladat átnézője:
+### Feladat átnézője: Győri Mihály (PFGIXS)
 
 A feladat elvégzése során elsőnek a travis dokumentációját néztem át, annak érdekében, hogy megtudjam, milyen .travis.yml fájl létrehozása szükséges a helyes használathoz. A commitokban nyomon követhető, hogy elsőnek csak a buildelésért felelős elemet raktam be a fájlba, ami bár lebuildelte a projektet, de a teszteket nem futtatta le. 
 
