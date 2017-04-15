@@ -1,4 +1,4 @@
-# Feladat megoldója: Stasz Balázs (BD8P7P)
+**Feladat megoldója: Stasz Balázs (BD8P7P)**
 
 A SonarLint plugin telepítése után a VerbalExpressions projektben beállítottam a References -> Analyzers -> Open Active Rule Set menüpont alatt, hogy a SonarAnalyzer.CSharp ruleset minden egyes, általa nem megfelelőnek vélt kód részletre Warning-ot dobjon. A három osztályban összesen 45 javasolt változtatás volt.
 
