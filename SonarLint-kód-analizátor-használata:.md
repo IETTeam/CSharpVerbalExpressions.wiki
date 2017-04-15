@@ -1,6 +1,6 @@
 **Feladat megoldója: Stasz Balázs (BD8P7P)**
 
-A SonarLint plugin telepítése után a VerbalExpressions projektben beállítottam a References -> Analyzers -> Open Active Rule Set menüpont alatt, hogy a SonarAnalyzer.CSharp ruleset minden egyes, általa nem megfelelőnek vélt kód részletre Warning-ot dobjon. A három osztályban összesen 45 javasolt változtatás volt.
+A SonarLint plugin telepítése után a VerbalExpressions projektben beállítottam a References -> Analyzers -> Open Active Rule Set menüpont alatt, hogy a SonarAnalyzer.CSharp ruleset minden, általa nem megfelelőnek vélt kód részletre Warning-ot dobjon. A három osztályban összesen 45 javasolt változtatás volt.
 
 A VerbalExpressions/CommonRegex osztályban 2 változtatás történt. Az első egy túl hosszúnak ítélt sor, melyet egy egyszerű sortörés megoldott. A második egy üres, statikus konstruktor, mely felesleges volt, így törlésre került.
 
