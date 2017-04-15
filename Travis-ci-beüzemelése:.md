@@ -1,5 +1,3 @@
-# **Travis-ci beüzemelése:**
-
 ### Feladat megoldója: Tóth Tamás (HOWX18)
 
 ### Feladat átnézője: Győri Mihály (PFGIXS)
