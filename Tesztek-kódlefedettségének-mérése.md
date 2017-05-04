@@ -7,10 +7,11 @@ A VerbalExpressions-hoz készült tesztek kódlefedettsége: 77.66 %
 A lefedetlen kódrészletek egy része abból áll, hogy egy értéket soha nem kérdeztünk le, vagy nem ellenőriztük, hogy a függvény dob-e ArgumentNullException-t.
 Az egyik korábbi feladatban a SolarLint javaslata alapján a default értékes függvények szét lettek választva, így az újonnan keletkezett függvények kódja nincs lefedve.
 Le nem fedett részek az eredeti program és tesztek alapján:
-* public VerbalExpressions Replace(string value) függvényben a tényleges csere nincs tesztelve
-* public VerbalExpressions RemoveModifier(char modifier) függvényben a SingleLine opciót soha nem távolítjuk el
-* public VerbalExpressions WithAnyCase(bool enable) függvényben nem teszteltük, hogy a hozzáadott "i" Modifier-el is megfelelően működik-e
+* public VerbalExpressions Replace(string value) függvényben a tényleges csere nincs tesztelve.
+* public VerbalExpressions RemoveModifier(char modifier) függvényben a SingleLine opciót soha nem távolítjuk el.
+* public VerbalExpressions WithAnyCase(bool enable) függvényben nem teszteltük, hogy a hozzáadott "i" Modifier-el is 
+  megfelelően működik-e.
 * public VerbalExpressions WithOptions(RegexOptions options) függvény nincs tesztelve
 * A Unit tesztekben egy kivételt úgy ellenőrzünk, hogy azt nem dobja a program. Ezt várjuk, azonban az a kódrészlet nem fut le. Helyette érdemes lehet olyan Assert-et használni, ahol kifejezetten azt várjuk, hogy ne dobjon kivételt a program.
 
-A ledefettség itt tekinthető meg: https://codecov.io/gh/IETTeam/CSharpVerbalExpressions
+A lefedettség itt tekinthető meg: https://codecov.io/gh/IETTeam/CSharpVerbalExpressions
