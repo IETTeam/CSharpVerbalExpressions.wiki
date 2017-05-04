@@ -11,7 +11,7 @@ Le nem fedett részek az eredeti program és tesztek alapján:
 * public VerbalExpressions RemoveModifier(char modifier) függvényben a SingleLine opciót soha nem távolítjuk el.
 * public VerbalExpressions WithAnyCase(bool enable) függvényben nem teszteltük, hogy a hozzáadott "i" Modifier-el is 
   megfelelően működik-e.
-* public VerbalExpressions WithOptions(RegexOptions options) függvény nincs tesztelve
+* public VerbalExpressions WithOptions(RegexOptions options) függvény nincs tesztelve.
 * A Unit tesztekben egy kivételt úgy ellenőrzünk, hogy azt nem dobja a program. Ezt várjuk, azonban az a kódrészlet nem fut le. Helyette érdemes lehet olyan Assert-et használni, ahol kifejezetten azt várjuk, hogy ne dobjon kivételt a program.
 
 A lefedettség itt tekinthető meg: https://codecov.io/gh/IETTeam/CSharpVerbalExpressions
